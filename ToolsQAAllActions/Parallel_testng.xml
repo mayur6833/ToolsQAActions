@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="methods" thread-count="3">
+  <test name="ParallelTest">
+    <classes>
+      <class name="A_ElementSectionTestCase.Ac_RadionButtonTestClass"/>
+      <class name="A_ElementSectionTestCase.Ad_WebTableTestClass"/>
+      <class name="C_AlertsFrameWindows_TabWindowhandleTestCases.Ca_BrowserWindows_NewTabTestClass"/>
+      <class name="A_ElementSectionTestCase.Af_UploadAndDownloadTestClass"/>
+      <class name="C_AlertsFrameWindows_TabWindowhandleTestCases.Cc_BrowserWindows_NewMessageWindowTestClass"/>
+      <class name="A_ElementSectionTestCase.Ab_CheckBoxTestCase"/>
+      <class name="A_ElementSectionTestCase.Ae_ButtonsTestClass"/>
+      <class name="A_ElementSectionTestCase.Aa_TextBoxTestClass"/>
+      <class name="D_AlertsFrameWindows_AlertTestCase.Da_AlertActionTestClass"/>
+      <class name="B_FormsSectionTestCase.Ba_PracticeFormTestClass"/>
+      <class name="C_AlertsFrameWindows_TabWindowhandleTestCases.Cb_BrowserWindows_NewWindowTestClass"/>
+    </classes>
+  </test> <!-- ParallelTest -->
+</suite> <!-- Suite -->
